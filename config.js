@@ -5,10 +5,12 @@ function reloadPresence(client) {
     .setApplicationId("1503556249922830398")
     .setType("PLAYING")
     .setName("Aimlabs")
-    .setStartTimestamp(global.startTime);
+    .setStartTimestamp(Date.now());
 
-  client.user.setActivity(activity.toJSON());
-  client.user.setStatus("dnd");
+  client.user.setPresence({
+    activities: [activity],
+    status: "dnd",
+  });
 }
 
 module.exports = reloadPresence;
