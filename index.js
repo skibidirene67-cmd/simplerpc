@@ -18,7 +18,7 @@ function connect() {
           activities: [{
             name: "Aimlabs",
             type: 0,
-            application_id: "1503556249922830398",
+            application_id: "506950362461110273",
             timestamps: { start: Date.now() }
           }]
         }
