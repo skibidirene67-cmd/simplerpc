@@ -1,7 +1,7 @@
 const discord = require("discord.js-selfbot-v13");
 
 function reloadPresence(client) {
-  const activity = new discord.RichPresence()
+  const activity = new discord.RichPresence(client)
     .setApplicationId("1503556249922830398")
     .setType("PLAYING")
     .setName("Aimlabs")
