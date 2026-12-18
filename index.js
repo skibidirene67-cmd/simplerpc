@@ -19,7 +19,7 @@ function connect() {
             name: "Aimlabs",
             type: 0,
             application_id: "506950362461110273",
-            timestamps: { start: Date.now() }
+            timestamps: { start: 1766087760000 }
           }]
         }
       }
